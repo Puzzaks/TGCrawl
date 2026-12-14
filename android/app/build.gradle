@@ -31,7 +31,11 @@ if (flutterVersionName == null) {
 
 android {
     namespace = "page.puzzak.tgcrawl"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
     ndkVersion = flutter.ndkVersion
     sourceSets {
         main {

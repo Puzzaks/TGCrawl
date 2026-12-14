@@ -3,7 +3,7 @@ description: "Project for Indexing of Telegram Channel Connections"
 repository: https://github.com/Puzzaks/TGCrawl
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 0.4.0+26121406
+version: 0.4.0+26121407
 
 environment:
   sdk: '^3.0.0'
