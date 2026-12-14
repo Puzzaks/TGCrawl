@@ -809,7 +809,7 @@ if ($SkipPlayStore) {
                     -ContentType "application/json" `
                     -Body "{}"
             } else {
-                throw
+                throw $commitErrorDetail
             }
         }
 
