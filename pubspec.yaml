@@ -1,56 +1,64 @@
 name: tgcrawl
 description: "Project for Indexing of Telegram Channel Connections"
+repository: https://github.com/Puzzaks/TGCrawl
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 0.0.4+4
+version: 0.4.0+26121406
 
 environment:
-  sdk: '>=2.19.3 <3.0.0'
+  sdk: '^3.0.0'
 
 
 dependencies:
-  http: ^1.1.2
+  m3x: ^0.0.7
+  m3x_graph:
+    path: packages/m3x_graph
+  http: ^1.7.0
   xml: ^6.5.0
   intl: ^0.17.0
   url_launcher: ^6.1.10
-  shared_preferences: ^2.0.12
+  shared_preferences: ^2.5.6
   material_design_icons_flutter: 7.0.7296
-  dynamic_color: ^1.6.9
+  dynamic_color: '>=1.8.1 <1.9.0'
   device_info_plus: ^10.1.1
-  path_provider: 2.0.9
-  tdlib: ^1.6.0
+  path_provider: ^2.1.6
+  tdlib: ^1.8.71+1
   collection: ^1.0.0
-  ffi: ^2.0.0
+  ffi: ^2.2.0
   meta: ^1.0.0
   rxdart: '>=0.26.0 <1.0.0'
-  permission_handler: ^11.3.1
-  file_picker: ^8.1.2
-  provider: ^6.0.5
+  permission_handler: ^11.4.0
+  file_picker: ^8.3.7
+  provider: ^6.1.6
   pretty_json: ^2.0.0
   graphview: ^1.2.0
-  restart_app: 1.2.1
   fluttertoast: ^8.0.8
-  flutter_file_dialog: ^3.0.2
-
-
-
+  flutter_file_dialog: ^3.3.6
   flutter:
     sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_background_service: ^5.1.0
+  flutter_local_notifications: ^22.3.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_lints: ^5.0.0
 
 flutter:
 
   uses-material-design: true
 
   assets:
+    - pubspec.yaml
+    - changelog.md
     - assets/config/languages.json
     - assets/config/authors.json
     - assets/config/intro.json
     - assets/config/uk.json
     - assets/config/en.json
+    - assets/config/pl.json
   fonts:
     - family: Flow
       fonts:
