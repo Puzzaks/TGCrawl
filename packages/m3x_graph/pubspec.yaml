@@ -1,0 +1,17 @@
+name: m3x_graph
+description: "High-performance GPU Canvas force-directed graph visualizer for Flutter with background Isolate layout, viewport culling, zoom LOD, and exact center-to-rim arrows."
+version: 0.1.0
+repository: https://github.com/Puzzaks/m3x_graph
+
+environment:
+  sdk: '^3.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0

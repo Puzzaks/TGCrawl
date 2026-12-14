@@ -30,6 +30,7 @@ migrate_working_dir/
 .pub-cache/
 .pub/
 /build/
+/packages/*/build/
 
 # Symbolication related
 app.*.symbols
@@ -38,7 +39,12 @@ app.*.symbols
 app.*.map.json
 
 # Android Studio will place build artifacts here
+/android/build/
 /android/app/debug
 /android/app/profile
 /android/app/release
+/android/key.properties
+/android/play-service-account.json
+*.jks
+*.keystore
 /devtools_options.yaml
